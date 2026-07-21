@@ -1,0 +1,22 @@
+{
+  "name": "oda-report-service",
+  "version": "1.1.0",
+  "private": true,
+  "description": "ODA-branded intelligence report PDF service — serverless (Vercel) build: Express + Handlebars + puppeteer-core/@sparticuz/chromium + Azure Blob upload",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@azure/storage-blob": "^12.24.0",
+    "@sparticuz/chromium": "^131.0.0",
+    "body-parser": "^1.20.2",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "handlebars": "^4.7.8",
+    "puppeteer-core": "^23.11.1"
+  }
+}
